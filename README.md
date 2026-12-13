@@ -1,6 +1,6 @@
-# Student Name: TARUN K
+# Name: TARUN K
 
-**Registration Number:** 212226040562
+## Reg No: 212226040562
 
 ## 1. Conditional Statements in Python: Even or Odd Checker
 
